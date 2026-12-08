@@ -1,0 +1,5 @@
+pytest
+httpx
+sqlalchemy
+fastapi
+python-multipart
